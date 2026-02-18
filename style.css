@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fa;
+}
+
+.hero {
+  text-align: center;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  color: white;
+  padding: 40px 20px;
+}
+
+.hero input {
+  margin-top: 15px;
+  padding: 8px;
+  width: 250px;
+}
+
+.create-post {
+  max-width: 800px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.create-post input,
+.create-post textarea {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+.create-post button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #4e73df;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.posts-section {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.post {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.post img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.post-meta {
+  font-size: 14px;
+  color: gray;
+}
+
+.post button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.like-btn {
+  background: #1cc88a;
+  color: white;
+  border: none;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insight Journal | Modern Blog Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>Insight Journal</h1>
+  <p>Sharing Ideas, Knowledge & Stories That Inspire Growth</p>
+  <input type="text" id="searchInput" placeholder="Search articles..." oninput="searchPosts()">
+</header>
+
+<section class="create-post">
+  <h2>Publish a New Article</h2>
+
+  <input type="text" id="title" placeholder="Article Title">
+  <input type="text" id="author" placeholder="Author Name">
+  <input type="text" id="category" placeholder="Category (Technology, Life, Business...)">
+  <input type="text" id="image" placeholder="Featured Image URL (optional)">
+  <textarea id="content" placeholder="Write your article content here..."></textarea>
+
+  <button onclick="addPost()">Publish Article</button>
+</section>
+
+<section class="posts-section">
+  <h2>Latest Articles</h2>
+  <div id="posts"></div>
+</section>
+
+<footer>
+  <p>© 2026 Insight Journal. Designed for Learning & Creativity.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
